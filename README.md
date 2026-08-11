@@ -1,16 +1,52 @@
-## Hi there 👋
+# Olá! Eu sou a Milena 👋
 
-<!--
-**eummilena/eummilena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora Front-end
 
-Here are some ideas to get you started:
+Sou formada em **Análise e Desenvolvimento de Sistemas** e atuo como **Desenvolvedora Front-end**, com foco na criação de interfaces modernas, responsivas e funcionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência e conhecimentos em desenvolvimento web, trabalhando com **JavaScript, React, TypeScript, Redux e APIs REST**. Também tenho experiência com **WordPress/Elementor** e interesse em **UI/UX**, buscando sempre desenvolver aplicações que combinem qualidade técnica, usabilidade e boa experiência para o usuário.
+
+Atualmente, estou focada em evoluir minhas habilidades em **React, TypeScript, gerenciamento de estado, testes automatizados e boas práticas de desenvolvimento**.
+
+---
+
+## 🛠️ Conhecimentos
+
+* Desenvolvimento de interfaces responsivas
+* Desenvolvimento de aplicações web e mobile
+* Consumo e integração com **APIs REST**
+* Gerenciamento de estado com **Redux**
+* Testes unitários com **Jest**
+* Testes end-to-end com **Playwright**
+* Desenvolvimento com **React **
+* TypeScript
+* Git e GitHub
+* UI/UX
+* WordPress e Elementor
+
+---
+
+## 🚀 Atualmente estudando
+
+* React e TypeScript
+* Arquitetura e boas práticas de Front-end
+* Testes automatizados
+* Jest e Playwright
+* Redux
+* UI/UX
+
+---
+
+## 📂 Projetos
+
+Aqui você encontrará projetos desenvolvidos durante minha trajetória profissional e de estudos, incluindo aplicações web, testes automatizados e experimentos com diferentes tecnologias.
+
+---
+
+## 📫 Contato
+milenabmota@gmail.com
+---
+
+### 💡 Em constante evolução
+
+> **Aprender, construir, testar e evoluir.**
