@@ -18,7 +18,7 @@ Atualmente, estou focada em evoluir minhas habilidades em **React, TypeScript, g
 * Gerenciamento de estado com **Redux**
 * Testes unitários com **Jest**
 * Testes end-to-end com **Playwright**
-* Desenvolvimento com **React **
+* Desenvolvimento com **React**
 * TypeScript
 * Git e GitHub
 * UI/UX
